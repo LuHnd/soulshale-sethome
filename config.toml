@@ -1,0 +1,10 @@
+# soulshale-sethome. Changes apply on restart.
+
+# The maximum number of homes a player can possibly acquire. Must be 1 or greater.
+max-home-limit = 10
+
+# Allow players to teleport to homes across different worlds (dimensions).
+allow-cross-dimension-teleport = false
+
+# en or ru
+language = "en"

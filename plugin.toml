@@ -1,0 +1,9 @@
+id = "soulshale-sethome"
+name = "SetHome"
+version = "0.1.0"
+api = "1.0"
+library = "soulshale_sethome"
+threading = "concurrent"
+sleep-safe = true
+uses = ["files"]
+description = "Named homes (/sethome, /home, /delhome, /homes) with per-player limits and admin commands."

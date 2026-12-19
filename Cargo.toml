@@ -1,0 +1,23 @@
+[workspace]
+
+[package]
+name = "soulshale-sethome"
+description = "Named homes (/sethome, /home, /delhome, /homes) with per-player limits for Soulshale servers."
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# SDK of the server version the plugin is built for; it runs on that and every later 1.x API.
+soulshale-plugin = { git = "https://github.com/hthoene/soulshale", tag = "v0.1.0-beta.34+mc26.4" }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+# The server refuses plugins built with panic = "abort".
+panic = "unwind"
